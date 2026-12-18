@@ -1,0 +1,15 @@
+Wp dan otomatik toplu mesaj gönderim botu 
+botun çalışması için bilgisiyarda phyton 
+https://www.python.org/downloads/ buradan indirebilirsniz
+ayrıca selenium kurulmuş olmalı bunun için cmd yi açıp 
+bu iki komutu çalıştırınız 
+pip install selenium
+pip install chromedriver-autoinstaller
+sizlere vermiş oldugum wp_otomasyon dosyasını
+C:\Users\HIZIR\bu konuma atarsanız 
+numbers.txt içine cep nolarını 
+messages.txt dosyasının içine gönderilmek istenen mesajı yazınız
+verilmiş olan bat dosyasına çift tıklamanız yeterli olucaktır
+tıkladıgınızda whatshapp web açılacaktır karekodu okuttuktan sonra 
+mesajlar gönderilmeye başlanıcaktır 
+

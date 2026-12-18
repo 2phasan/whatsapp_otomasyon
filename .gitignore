@@ -1,0 +1,5 @@
+numbers_cleaned.txt
+whatsapp_chrome_profile/
+.env
+__pycache__/
+.DS_Store
